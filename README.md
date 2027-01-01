@@ -4,7 +4,9 @@ A motorcycle dealership website built with HTML, CSS and JavaScript for the 23CS
 
 ## Run it
 
-Open `index.html` in a browser. There is nothing to install.
+**Live:** https://sidkatrunar-dot.github.io/UID_capstone/
+
+Or open `index.html` in a browser. There is nothing to install.
 
 ## Pages
 
